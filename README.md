@@ -6,9 +6,9 @@ An Android Dynamic Island style overlay and controls app.
 
 Versioned APK files are in [releases](releases/). Source archive: [Halo-Android-Source.zip](Halo-Android-Source.zip).
 
-The repository contains the APKs available from versions 1.1 through 3.3. Install the latest APK, then enable Halo Island's Notification Access and Display over other apps permissions.
+The repository contains the APKs available from versions 1.1 through 3.4. Install the latest APK, then enable Halo Island's Notification Access and Display over other apps permissions.
 
-## Highlights in 3.3
+## Highlights in 3.4
 
 - Interactive media controls, notification cards, timer and stopwatch
 - Custom island placement, size, color, appearance and motion
